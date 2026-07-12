@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.1.0",
+  "status": "Synthetic draft",
+  "record_count": 12,
+  "min_public_cohort": 5,
+  "generated_at": "2026-07-12",
+  "dimensions": [
+    {
+      "name": "academic_support",
+      "count": 8
+    },
+    {
+      "name": "emotional_support",
+      "count": 6
+    },
+    {
+      "name": "identity_or_relationships",
+      "count": 4
+    },
+    {
+      "name": "safety_sensitive",
+      "count": 2
+    }
+  ]
+}
