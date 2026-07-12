@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Make AI Visible Synthetic Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <p class="eyebrow">Synthetic aggregate MVP</p>
+        <h1>Make AI Visible dashboard</h1>
+        <p>
+          Public views should show aggregate, publication-approved patterns only. This
+          prototype uses synthetic data and suppresses cohorts below the privacy threshold.
+        </p>
+      </header>
+
+      <section class="summary" aria-label="Dataset summary">
+        <article>
+          <span id="record-count">0</span>
+          <p>synthetic records</p>
+        </article>
+        <article>
+          <span id="threshold">0</span>
+          <p>minimum cohort threshold</p>
+        </article>
+        <article>
+          <span id="freshness">Draft</span>
+          <p>data status</p>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Behavioral dimensions</h2>
+        <div id="chart" class="chart"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Methodology</h2>
+        <p id="methodology">
+          No individual conversations, quotes, schools, locations, or small cohorts should
+          appear in this dashboard.
+        </p>
+      </section>
+    </main>
+    <script src="src/dashboard.js"></script>
+  </body>
+</html>

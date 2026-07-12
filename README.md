@@ -26,3 +26,17 @@ The dashboard must only consume aggregate, publication-approved data. No raw con
 ## First Milestone
 
 Build a static dashboard using synthetic aggregate data, including suppression rules for cohorts below the publication threshold.
+
+## Current Prototype
+
+This repo includes a static synthetic aggregate dashboard:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open `http://127.0.0.1:8000`.
+
+The dashboard reads `data/synthetic_aggregate.json`, displays aggregate dimension counts,
+and suppresses cohorts below `min_public_cohort`. It must not ship raw conversations,
+quotes, individual records, schools, locations, or reviewer-only data.
