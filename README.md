@@ -40,3 +40,9 @@ Then open `http://127.0.0.1:8000`.
 The dashboard reads `data/synthetic_aggregate.json`, displays aggregate dimension counts,
 and suppresses cohorts below `min_public_cohort`. It must not ship raw conversations,
 quotes, individual records, schools, locations, or reviewer-only data.
+
+## Developer Notes
+
+- [src/README.md](src/README.md) explains the dashboard rendering code.
+- [data/README.md](data/README.md) explains the synthetic aggregate data.
+- [scripts/README.md](scripts/README.md) explains the static validation check.
